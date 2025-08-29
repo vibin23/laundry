@@ -1,0 +1,23 @@
+[{
+  "_id": {
+    "$oid": "65dc22f5a79c1bd9894363bf"
+  },
+  "name": "Admin",
+  "email": "admin@gmail.com",
+  "phone": "9876543210",
+  "password": "$2b$10$PreutcIF6qhir42GQpmoeOywF2iKUpNWwQ76itmaYpQo3OEGp0Ozm",
+  "profile": "1708925685468-548458498-cheerful-young-caucasian-businessman_171337-727.avif",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66711d4fdfcc72c9fcfb8e8b"
+  },
+  "name": "Admin",
+  "email": "email@gmail.com",
+  "phone": {
+    "$numberLong": "847474748848"
+  },
+  "password": "$2b$10$z/E6Pqka8pURGHjED8Ezv.22KDWNF9QD3vJeHkAZ08WEdltSOXwk6",
+  "__v": 0
+}]

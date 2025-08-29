@@ -1,0 +1,16 @@
+[{
+  "_id": {
+    "$oid": "667a63bf177db0dc8f2ee947"
+  },
+  "Order_id": {
+    "$oid": "667a63bf177db0dc8f2ee943"
+  },
+  "name": "Gautham",
+  "email": "gauthamkotian02@gmail.com",
+  "phone": 2345432,
+  "address": "Mangalore4",
+  "state": "karnataka",
+  "pinCode": 2345,
+  "status": "Pending",
+  "__v": 0
+}]

@@ -1,0 +1,11 @@
+[{
+  "_id": {
+    "$oid": "66791d6dcd017c6ec6b82e1a"
+  },
+  "name": "Gautham Kotian",
+  "email": "gauthamkotian02@gmail.com",
+  "phone": "5656565656",
+  "password": "$2b$10$AFxzyBt.gAZQquhi/1ecFuDOSTI5bpBGlX9Vbu7kmJKfi.DvJGwie",
+  "profile": "1719213421319-871832059-product-6.jpg",
+  "__v": 0
+}]

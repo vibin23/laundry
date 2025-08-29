@@ -1,0 +1,18 @@
+[{
+  "_id": {
+    "$oid": "66712655aeae37adc398e60f"
+  },
+  "title": "Ironing and Pressing Service",
+  "status": "Active",
+  "__v": 0,
+  "picture": "1718779550055-958897085-steam-iron.png"
+},
+{
+  "_id": {
+    "$oid": "667126ecaeae37adc398e613"
+  },
+  "title": "Dry Cleaning",
+  "picture": "1718779564845-948175312-laundry.png",
+  "status": "Active",
+  "__v": 0
+}]

@@ -1,0 +1,36 @@
+[{
+  "_id": {
+    "$oid": "667a63bf177db0dc8f2ee943"
+  },
+  "OrderDetails": [
+    {
+      "productId": {
+        "$oid": "66712a86d189b4f6af6806e6"
+      },
+      "total": 400,
+      "quantity": 2,
+      "_id": {
+        "$oid": "667a63bf177db0dc8f2ee944"
+      }
+    },
+    {
+      "productId": {
+        "$oid": "66751c1e23d4d83500b125be"
+      },
+      "total": 400,
+      "quantity": 1,
+      "_id": {
+        "$oid": "667a63bf177db0dc8f2ee945"
+      }
+    }
+  ],
+  "User_id": {
+    "$oid": "66791d6dcd017c6ec6b82e1a"
+  },
+  "status": "pending",
+  "GrandTotal": 800,
+  "createdAt": {
+    "$date": "2024-06-25T06:29:19.030Z"
+  },
+  "__v": 0
+}]

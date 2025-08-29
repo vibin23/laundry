@@ -1,0 +1,90 @@
+[{
+  "_id": {
+    "$oid": "66712a86d189b4f6af6806e6"
+  },
+  "title": "Shirts",
+  "picture": "1718943864555-138065787-stack-t-shirt-polo.jpg",
+  "description": "100/per",
+  "price": "200",
+  "quantity": "4",
+  "category_id": {
+    "$oid": "66712655aeae37adc398e60f"
+  },
+  "status": "Active",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6675006623d4d83500b1246d"
+  },
+  "title": "T-shirts",
+  "picture": "1718943845887-337781213-blue-t-shirt.jpg",
+  "description": "50/per",
+  "price": "50",
+  "quantity": "undefined",
+  "category_id": {
+    "$oid": "66712655aeae37adc398e60f"
+  },
+  "status": "Active",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6675009e23d4d83500b12477"
+  },
+  "title": "Saree",
+  "picture": "1718943901633-808319656-chinese-silk-tourist-items-asian-market.jpg",
+  "description": "200/per",
+  "price": "200",
+  "quantity": "undefined",
+  "category_id": {
+    "$oid": "66712655aeae37adc398e60f"
+  },
+  "status": "Active",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6675014223d4d83500b1247c"
+  },
+  "title": "Jacket",
+  "picture": "1718944066683-401068156-product-6.jpg",
+  "description": "350/per",
+  "price": "350",
+  "quantity": "undefined",
+  "category_id": {
+    "$oid": "66712655aeae37adc398e60f"
+  },
+  "status": "Active",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6675016a23d4d83500b12481"
+  },
+  "title": "Kurtha",
+  "picture": "1718944106296-333387374-product-12.jpg",
+  "description": "150/per",
+  "price": "150",
+  "quantity": "undefined",
+  "category_id": {
+    "$oid": "66712655aeae37adc398e60f"
+  },
+  "status": "Active",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66751c1e23d4d83500b125be"
+  },
+  "title": "Tshirt",
+  "picture": "1718950942915-485271491-product-2.jpg",
+  "description": "400/per",
+  "price": "400",
+  "quantity": "undefined",
+  "category_id": {
+    "$oid": "667126ecaeae37adc398e613"
+  },
+  "status": "Active",
+  "__v": 0
+}]
